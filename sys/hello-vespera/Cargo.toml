@@ -1,0 +1,17 @@
+[package]
+name = "hello-vespera"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "hello-vespera"
+path = "src/main.rs"
+
+[dependencies]
+vespera-sys = { path = "../vespera-sys" }
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true
+strip = true

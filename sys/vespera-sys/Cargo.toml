@@ -1,0 +1,13 @@
+[package]
+name = "vespera-sys"
+version = "0.1.0"
+edition = "2024"
+links = "vesp"
+
+[lib]
+name = "vespera_sys"
+
+[dependencies]
+
+[build-dependencies]
+bindgen = "0.72"

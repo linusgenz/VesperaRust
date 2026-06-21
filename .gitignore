@@ -1,0 +1,4 @@
+rust/.git/
+sys/hello-vespera/.git/
+
+*.rs
