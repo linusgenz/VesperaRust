@@ -1,0 +1,25 @@
+[package]
+name = "hello-vespera"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "hello-vespera"
+path = "src/main.rs"
+
+[dependencies]
+slint-platform = { path = "../../slint-platform" }
+slint = { version = "1.17.0", default-features = false, features = ["renderer-software", "std", "compat-1-2"] }
+vespera-sys = { path = "../../vespera-sys" }
+vespera-ui = { path = "../../vespera-ui" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[build-dependencies]
+slint-build = "1.17.0"
+vespera-build = { path = "../../vespera-build" }

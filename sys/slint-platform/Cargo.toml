@@ -1,0 +1,8 @@
+[package]
+name = "slint-platform"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+vespera-sys = { path = "../vespera-sys" }
+slint = { version = "1.17.0", default-features = false, features = ["renderer-software", "std", "compat-1-2", "unstable-fontique-010"] }
