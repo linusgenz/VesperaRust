@@ -1,7 +1,0 @@
-[package]
-name = "vespera-build"
-version = "0.1.0"
-edition = "2024"
-
-[dependencies]
-slint-build = "1.17.0"

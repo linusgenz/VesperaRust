@@ -1,8 +1,0 @@
-[workspace]
-resolver = "2"
-members = [
-    "apps/hello-vespera",
-    "vespera-sys",
-    "slint-platform",
-    "vespera-build",
-]

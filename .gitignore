@@ -1,5 +1,4 @@
 sys/hello-vespera/.git/
 
-*.rs
-
 .idea/
+install/

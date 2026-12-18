@@ -1,8 +1,13 @@
-vespera target ist unter no tls eingehangen in rust src. sys/thread_local/mod.rs
-
-- ARGS ✔️
-- ENV  ✔️
-- FS base ✔️
-- Paths ✔️
-- Path ✔️
-- Time ✔️
+- alloc ✔️
+- args ✔️
+- env  ✔️
+- fs base ✔️
+- stdio ✔️
+- paths ✔️
+- path ✔️
+- time ✔️
+- thread ✔️
+- sync ✔️
+- pipe ✔️
+- os_str (no adjustment needed) ✔️
+- process ✔️
